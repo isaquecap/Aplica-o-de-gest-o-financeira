@@ -1,0 +1,16 @@
+F001|Joao Silva|123456789|Continente|2024-10-01
+PRODUTO|Alimentar|P001|Arroz|Arroz Branco|10|2.0|20.0|6.0%|1.2|21.2|false|reduzida|ISO22000|
+PRODUTO|Farmaceutico|P002|Paracetamol|Medicamento para dor|5|1.2|6.0|23.0%|1.3800000000000001|7.38|false|analgesico
+TOTAIS|26.0|2.58|28.58
+F002|Maria Oliveira|987654321|Madeira|2024-10-16
+PRODUTO|Alimentar|P003|Vinho|Vinho do Porto|3|22.0|66.0|13.0%|8.58|74.58|false|intermediaria||vinho
+PRODUTO|Farmaceutico|P004|RITALINA LA|Medicamento TDHA|2|12.5|25.0|5.0%|1.25|26.25|true|Miguel Almeida
+TOTAIS|91.0|9.83|100.83
+F003|Carlos Santos|456123789|Acores|2024-07-07
+PRODUTO|Alimentar|P006|Feijao|Preto|2|3.5|7.0|8.1%|0.5670000000000001|7.567|true|intermediaria||enlatados
+PRODUTO|Alimentar|P005|Aveia|integral|2|3.5|7.0|14.400000000000002%|1.008|8.008|true|normal||
+TOTAIS|26.5|4.345000000000001|30.845
+F004|Joao Silva|123456789|Continente|2024-12-12
+PRODUTO|Alimentar|P007|Bacalhau|Peixe|1|25.0|25.0|13.0%|3.25|28.25|false|intermediaria||congelados
+PRODUTO|Farmaceutico|P008|Vacina|Veterinaria|1|22.5|22.5|6.0%|1.3499999999999999|23.85|true|Margarida Garret
+TOTAIS|47.5|4.6|52.1
